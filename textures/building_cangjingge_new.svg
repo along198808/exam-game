@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="100%" height="100%">
+  <!-- 藏经阁 — 等距透视 双层楼阁 -->
+  <!-- 地基阴影 -->
+  <ellipse cx="100" cy="155" rx="70" ry="18" fill="rgba(0,0,0,0.10)"/>
+  <!-- 台基 -->
+  <polygon points="100,145 40,120 100,95 160,120" fill="#b8a888" stroke="#8a7a6a" stroke-width="0.6"/>
+  <polygon points="40,120 40,130 100,155 100,145" fill="#a89878" stroke="#8a7a6a" stroke-width="0.6"/>
+  <polygon points="160,120 160,130 100,155 100,145" fill="#b8a888" stroke="#8a7a6a" stroke-width="0.6"/>
+  <!-- 一楼墙体 -->
+  <polygon points="100,130 50,108 50,70 100,92" fill="#c8b898" stroke="#8a7a6a" stroke-width="0.6"/>
+  <polygon points="100,130 50,108 50,70 100,92" fill="#c8b898" stroke="#8a7a6a" stroke-width="0.6" transform="translate(50,0) scale(-1,1) translate(50,0)"/>
+  <!-- 一楼屋顶（飞檐） -->
+  <polygon points="100,82 35,60 100,25 165,60" fill="#8a3a2a" stroke="#6a2a1a" stroke-width="0.8"/>
+  <polygon points="35,60 33,65 100,100 100,82" fill="#7a2a1a" stroke="#6a2a1a" stroke-width="0.8"/>
+  <polygon points="165,60 167,65 100,100 100,82" fill="#8a3a2a" stroke="#6a2a1a" stroke-width="0.8"/>
+  <!-- 飞檐翘角 -->
+  <polygon points="35,60 25,50 30,68 35,60" fill="#9a4a3a" stroke="#6a2a1a" stroke-width="0.5"/>
+  <polygon points="165,60 175,50 170,68 165,60" fill="#9a4a3a" stroke="#6a2a1a" stroke-width="0.5"/>
+  <!-- 二楼墙体 -->
+  <polygon points="100,62 65,48 65,20 100,34" fill="#d8c8a8" stroke="#8a7a6a" stroke-width="0.6"/>
+  <polygon points="100,62 135,48 135,20 100,34" fill="#c8b898" stroke="#8a7a6a" stroke-width="0.6"/>
+  <!-- 二楼窗户 -->
+  <polygon points="100,52 80,44 80,32 100,40" fill="#80b0d0" stroke="#6a5a4a" stroke-width="0.4"/>
+  <polygon points="100,52 120,44 120,32 100,40" fill="#80b0d0" stroke="#6a5a4a" stroke-width="0.4"/>
+  <!-- 二楼屋顶（飞檐） -->
+  <polygon points="100,26 50,12 100,-10 150,12" fill="#7a2a1a" stroke="#5a1a0a" stroke-width="0.8"/>
+  <polygon points="50,12 48,16 100,38 100,26" fill="#6a1a0a" stroke="#5a1a0a" stroke-width="0.8"/>
+  <polygon points="150,12 152,16 100,38 100,26" fill="#7a2a1a" stroke="#5a1a0a" stroke-width="0.8"/>
+  <!-- 飞檐翘角 二楼 -->
+  <polygon points="50,12 42,4 46,18 50,12" fill="#8a3a2a" stroke="#5a1a0a" stroke-width="0.5"/>
+  <polygon points="150,12 158,4 154,18 150,12" fill="#8a3a2a" stroke="#5a1a0a" stroke-width="0.5"/>
+  <!-- 一楼门 -->
+  <polygon points="100,120 85,114 85,98 100,104" fill="#6a4a3a" stroke="#4a2a1a" stroke-width="0.4"/>
+  <polygon points="100,120 115,114 115,98 100,104" fill="#5a3a2a" stroke="#4a2a1a" stroke-width="0.4"/>
+  <!-- 一楼窗户 -->
+  <polygon points="65,112 60,110 60,96 65,98" fill="#a0c0d0" stroke="#6a5a4a" stroke-width="0.3"/>
+  <polygon points="135,112 140,110 140,96 135,98" fill="#a0c0d0" stroke="#6a5a4a" stroke-width="0.3"/>
+  <!-- 藏书装饰 - 竹简卷轴 -->
+  <g transform="translate(75,78)" opacity="0.7">
+    <rect x="-3" y="-6" width="6" height="12" rx="3" fill="#d4b494" stroke="#a08060" stroke-width="0.3"/>
+  </g>
+  <g transform="translate(90,76)" opacity="0.7">
+    <rect x="-3" y="-6" width="6" height="12" rx="3" fill="#d4b494" stroke="#a08060" stroke-width="0.3"/>
+  </g>
+  <g transform="translate(110,76)" opacity="0.7">
+    <rect x="-3" y="-6" width="6" height="12" rx="3" fill="#d4b494" stroke="#a08060" stroke-width="0.3"/>
+  </g>
+  <g transform="translate(125,78)" opacity="0.7">
+    <rect x="-3" y="-6" width="6" height="12" rx="3" fill="#d4b494" stroke="#a08060" stroke-width="0.3"/>
+  </g>
+  <!-- 金光书卷 -->
+  <g transform="translate(100,80)" opacity="0.4">
+    <circle cx="0" cy="0" r="10" fill="#ffd700">
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
