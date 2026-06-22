@@ -1,0 +1,29 @@
+{
+  "examId": "baodai-2026",
+  "examName": "保荐代表人考试",
+  "examNameShort": "保代",
+  "version": "2026-06",
+  "totalQuestions": 591,
+  "subjects": [
+    {
+      "id": "持续督导",
+      "name": "持续督导",
+      "order": 1
+    },
+    {
+      "id": "定价销售",
+      "name": "定价销售",
+      "order": 2
+    },
+    {
+      "id": "财务顾问",
+      "name": "财务顾问",
+      "order": 3
+    }
+  ],
+  "subjectColors": {
+    "持续督导": "#639922",
+    "定价销售": "#378ADD",
+    "财务顾问": "#BA7517"
+  }
+}

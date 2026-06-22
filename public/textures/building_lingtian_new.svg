@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="100%" height="100%">
+  <!-- 灵田 — 等距透视 -->
+  <!-- 地基阴影 -->
+  <ellipse cx="100" cy="130" rx="85" ry="20" fill="rgba(0,0,0,0.10)"/>
+  <!-- 田垄地块 -->
+  <g transform="translate(100,100)">
+    <!-- 后层田垄 -->
+    <polygon points="-70,-20 0,-50 70,-20 0,10" fill="#7a9c59" stroke="#5a7c39" stroke-width="0.8"/>
+    <!-- 中层田垄 -->
+    <polygon points="-75,0 0,-30 75,0 0,30" fill="#8aac69" stroke="#5a7c39" stroke-width="0.8"/>
+    <!-- 前层田垄 -->
+    <polygon points="-80,20 0,-10 80,20 0,50" fill="#9bbc79" stroke="#5a7c39" stroke-width="0.8"/>
+    <!-- 田垄线条 -->
+    <line x1="-50" y1="5" x2="-50" y2="-15" stroke="#6a8c49" stroke-width="1.2"/>
+    <line x1="-25" y1="17" x2="-25" y2="-3" stroke="#6a8c49" stroke-width="1.2"/>
+    <line x1="0" y1="30" x2="0" y2="10" stroke="#6a8c49" stroke-width="1.2"/>
+    <line x1="25" y1="17" x2="25" y2="-3" stroke="#6a8c49" stroke-width="1.2"/>
+    <line x1="50" y1="5" x2="50" y2="-15" stroke="#6a8c49" stroke-width="1.2"/>
+  </g>
+  <!-- 作物（绿苗） -->
+  <g fill="#b8d488" opacity="0.9">
+    <ellipse cx="60" cy="105" rx="5" ry="3"/>
+    <ellipse cx="75" cy="98" rx="5" ry="3"/>
+    <ellipse cx="90" cy="105" rx="5" ry="3"/>
+    <ellipse cx="110" cy="98" rx="5" ry="3"/>
+    <ellipse cx="125" cy="105" rx="5" ry="3"/>
+    <ellipse cx="140" cy="98" rx="5" ry="3"/>
+  </g>
+  <!-- 灵草发光特效 -->
+  <g opacity="0.3">
+    <circle cx="85" cy="100" r="4" fill="#88dd44">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="115" cy="94" r="4" fill="#88dd44">
+      <animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <!-- 小茅屋（后侧） -->
+  <g transform="translate(140,55)">
+    <!-- 屋身右侧 -->
+    <polygon points="0,0 25,10 25,30 0,20" fill="#a08060" stroke="#705040" stroke-width="0.6"/>
+    <!-- 屋身左侧 -->
+    <polygon points="0,0 -25,10 -25,30 0,20" fill="#907050" stroke="#705040" stroke-width="0.6"/>
+    <!-- 屋顶 -->
+    <polygon points="-35,12 0,-8 35,12 0,28" fill="#6a5a4a" stroke="#4a3a2a" stroke-width="0.6"/>
+    <polygon points="-35,12 -30,9 -5,25 0,28" fill="#5a4a3a" stroke="#4a3a2a" stroke-width="0.6"/>
+    <!-- 门 -->
+    <polygon points="-4,20 4,16 4,28 -4,24" fill="#503020" stroke="#302010" stroke-width="0.4"/>
+  </g>
+  <!-- 灵泉（左侧） -->
+  <g transform="translate(50,80)">
+    <ellipse cx="0" cy="0" rx="12" ry="6" fill="#88ccee" stroke="#5090b0" stroke-width="0.6"/>
+    <ellipse cx="0" cy="-2" rx="8" ry="4" fill="#aaddee"/>
+    <ellipse cx="0" cy="-4" rx="4" ry="2" fill="#cceeff" opacity="0.8"/>
+  </g>
+</svg>
